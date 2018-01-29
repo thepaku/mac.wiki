@@ -1,0 +1,1 @@
+You dropped by here because you are interested in mac. Do you also have problems with your mac? Same here.. Thats why I wrote this article about [pokerstars not working on mac](http://gpugames.com/pokerstars-wont-open-on-mac-fix-guide/).
